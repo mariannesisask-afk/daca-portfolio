@@ -2,17 +2,18 @@
 
 ## Roll A API Query
 
-Minu selle nädala ülesandeks on luua Python funktsioonid, mis pärivad andmeid UrbanStyle.ltd Supabase API-st: müügi- kliendi- ja tooteandmed. 
+## Mida ma tegin
 
-## Sisend 
-Upabase Python Client (supabase-py), .env fail API tunnustega
+- lõin Python funktsioonid, mis pärivad andmeid UrbanStyle.ltd Supabase API-st: müügi- kliendi- ja tooteandmed
+- tegin data_fetcher.py faili 3 funktisooniga, mis tagastavad DataFrame´e (fetch-sales, fetch-products, fetch-customers)
 
-## Väljund
-data_fetcher.py fail, 3 funktisooni, mis tagastavad DataFrame´e (fetch-sales, fetch-products, fetch-customers)
+## Mida ma õppisin
 
-## Meeskonna eesmärk 
+## Failid, minu väljud
 
-Meeskonna ülesandeks on luua automaatne andmetöötluse torustik ehk pipeline’i. See automatiseeritud ETL-torujuhe suudab andmeid otse pilvandmebaasist pärida, neid töödelda ja turvaliselt hallata. 
+- data fetcher.py fail (sisaldab 3 funktiooni, mis tagastab DataFrame´e)
+- output failid (customers.csv, products.csv ja sales.csv)
+
 
 ## Meeskonnaliikmete rollid
 
@@ -23,5 +24,12 @@ Meeskonna ülesandeks on luua automaatne andmetöötluse torustik ehk pipeline�
 | Katariina Raid | C: Visualization + Saving| Windows |
 | Hannes Saarmets | D: Automation Script | Mac |
 
-## Nädala tulemus 
-Töötav end-to-end pipeline, kus 4 moodulit ühendatakse üheks süsteemiks ja töötab veatult.
+## Meeskonnatöö tulemus
+
+Meeskonna ülesandeks oli luua töötav end-to-end pipeline, kus 4 moodulit ühendatakse üheks süsteemiks ja töötab veatult. See suudab andmeid otse pilvandmebaasist pärida, neid töödelda ja turvaliselt hallata. 
+
+## AI kasutamine:
+
+Kasutasin ChatGPT peamiselt koodi debugimiseks ja selgitamiseks, mõnel juhul ka koodi ehitamisel. Ärianalüüs, soovitused ja järeldused on minu omad. 
+
+
