@@ -1,17 +1,25 @@
-# Week 7 — Python Pandase kasutamine andmeanalüüsis
+# Week 7 — Python Pandas
 
 ## Minu roll
 
 **Roll D Visualization**
 
-Minu vastutus Week 7 jooksul oli luua 3 Plotly diagrammi RFM tulemuste esitamiseks ja koostada lühikeäritõlgendus Markole peamiste leidude ja soovitustega.
-  
-## Minu week-7 töö väljund
+## Mida ma tegin
 
-Jupyter Notebook sektsioon, mis sisaldab:
-- 3 Plotly diagrammi (segmentide jaotus, hajuvusdiagramm, top VIP)
-- Äritõlgendust Markole (3-5 lauset)
-- Konkreetseid soovitusi (VIP programm, win-back kampaania)
+- lõin 3 Plotly diagrammi RFM tulemuste esitamiseks
+- koostasin lühikese äritõlgendus peamiste leidude ja soovitustega
+
+## Mida ma õppisin
+
+- Õppisin kasutama Python pandast andmeanalüüsis
+- Õppisin, kuidas SQL-i oskusi saab rakendada Pythoni süntaksis, luues võimsaid andmestruktuure DataFrame'ide näol
+- Õppisin, kuidas viia ellu RFM-analüüsi (Recency, Frequency, Monetary)
+  
+## Minu väljund
+
+- Jupyter Notebook sektsioon 3 Plotly diagrammiga (segmentide jaotus, hajuvusdiagramm, top VIP)
+- RFM-analüüsi tulemused
+- Dashboard diagrammide ja soovitustega
 
 ## Meeskonnaliikmete rollid
 
@@ -29,11 +37,11 @@ Jupyter Notebook sektsioon, mis sisaldab:
 2. Slaidiesitlus
 [W7-session7-demo.md](https://docs.google.com/presentation/d/12uFSfnfwM7g_wpSsCB80iVCUt2_qIWbxNVRI2Ty02pg/edit?usp=sharing)
 
-## Mida ma õppisin
+## AI kasutamine: 
 
-- Õppisin kasutama Pythonit ja pandast andmeanalüüsis
-- Õppisin, kuidas SQL-i oskusi saab rakendada Pythoni süntaksis, luues võimsaid andmestruktuure DataFrame'ide näol
-- Õppisin, kuidas viia ellu RFM-analüüsi (Recency, Frequency, Monetary)
+
+
+
 
 
 
