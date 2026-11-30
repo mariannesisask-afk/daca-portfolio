@@ -1,8 +1,10 @@
-# Week 2 — Data Cleaning
+# Week 2 — Andmete puhastamine
 
 ## Minu roll
 
-**Product Data Cleaner**
+**Roll C Product Data Cleaner**
+
+## Mida ma tegin
 
 Minu vastutus Week 2 jooksul on luua products tabelist koopia ja seejärel puhastada tabel, saades aru:
 
@@ -13,14 +15,15 @@ Minu vastutus Week 2 jooksul on luua products tabelist koopia ja seejärel puhas
 - kas esineb äärmuslikke hindasid;
 - kas sama kategooriat esineb erinevas kirjapildis.
 
+
+## Mida ma õppisin
+
+Õppisin, et esimese asjana tuleb teha tabelist koopia, sest undo nuppu ei ole olemas ja delete käsku tagasi võtta ei saa. Õppisin kuidas puhastada tooteandmeid ja mida erinevad leiud võivad kaasa tuua.
   
-## Minu week-2 töö väljund
+## Failid
 
-Puhastamisraport (duplikaadid leitud, NULL-id leitud, formaadivead, soovitused)
-
-- week-2/README.me — nädala töö ja minu osa kirjeldus
-- week-2 SQL-päringud sql failina
-- Week-2 päringute ja tulemuste ekraanipildid
+- Minu SQL-päringud sql failina
+- Minu päringute ja tulemuste ekraanipildid
 
 ## Meeskonnaliikmete rollid
 
@@ -31,14 +34,11 @@ Puhastamisraport (duplikaadid leitud, NULL-id leitud, formaadivead, soovitused)
 | Marianne Sisask | C: Product Data Cleaner | Mac |
 | Kerty Kaljumäe | D: Data Quality Analyst | Windows |
 
-## Meekonnatöö väljund: koondraport puhastamise tulemustega:
+## Meekonnatöö väljund - koondraport puhastamise tulemustega:
 
 [W2-session3-demo](https://docs.google.com/presentation/d/1eH0oy5EjVSSXujXePEVqBoE1ndanLZXcpGtI95Zl9yA/edit?usp=sharing)
 
 
-## Mida ma õppisin
-
-Õppisin, et esimese asjana tuleb teha tabelist koopia, sest undo nuppu ei ole olemas ja delete käsku tagasi võtta ei saa. Õppisin kuidas puhastada tooteandmeid ja mida erinevad leiud võivad kaasa tuua.
 
 
 
