@@ -2,22 +2,26 @@
 
 ## Minu roll
 
-**Müügi koondandmed**
+**Roll A Müügi koondandmed**
 
-Minu vastutus Week 4 jooksul on koosta müügistatistika raport: kuu- ja kategooriapõhised koondnumbrid, kuised trendid (kasutades GROUP BY, HAVING ja CTE-d)
+## Mida ma tegin
 
-- Leida müük kuude kaupa;
-- Vaadata müüki kategooriate kaupa;
-- Leida kuised trendid CTE-ga;
+Minu vastutus Week 4 jooksul on koosta müügistatistika raport: kuu- ja kategooriapõhised koondnumbrid ja kuised trendid (kasutades GROUP BY, HAVING ja CTE-d)
 
-  
-## Minu week-4 töö väljund
+- Leidsin müügi kuude kaupa
+- Vaatasin müüki kategooriate kaupa
+- Leidsin kuised trendid CTE-ga
 
-SQL päringud (.sql fail) + tulemuste screenshot + analüüs
+## Mida ma õppisin
 
-- week-4 README.me — nädala töö ja minu osa kirjeldus
-- week-4 SQL-päringud sql failina
-- Week-4 ekraanipilt minu tulemustest 
+Õppisin GROUP BY lausete, agregaatfunktsioonide (COUNT, SUM, AVG, MIN, MAX) ning andmete filtreerimiseks mõeldud HAVING klausli kasutamist. 
+
+## Failid
+
+- Minu SQL-päringud sql failina
+- Ekraanipilt minu tulemustest
+- Visualiseeritud tulemused png failina
+- Tulemuste analüüs .md failina
 
 ## Meeskonnaliikmete rollid
 
@@ -28,13 +32,11 @@ SQL päringud (.sql fail) + tulemuste screenshot + analüüs
 | Katariina Raid | C: Inventuuristatistika | Windows |
 | Hannes Saarmets | D: Turunduskampaaniate ROI | Mac |
 
-## Meekonnatöö väljund: koondraport puhastamise tulemustega:
+## Meekonnatöö väljund:
 
 [W4-session3-demo](https://docs.google.com/presentation/d/1Nc3CT6BlMXiPIJu1KvxRVRQWzAEdJ32FoD-Oh7y5uyo/edit?usp=sharing)
 
-## Mida ma õppisin
 
-Õppisin samm-sammult GROUP BY lausete, agregaatfunktsioonide (COUNT, SUM, AVG, MIN, MAX) ning andmete filtreerimiseks mõeldud HAVING klausli kasutamist. Samuti tutvusin edasijõudnutele mõeldud CTE-ga (Common Table Expressions) ja aknaga funktsioonidega (window functions), mis aitavad struktureerida keerulisi äriküsimusi. 
 
 
 
