@@ -10,9 +10,15 @@ Dashboard sisaldab järgmisi vaateid:
 4. **KPI näitajad** – kogukäive, tellimuste arv ja keskmine tellimus.
 5. **Hooajalisuse visualiseerimine** – diagrammidel annotatsioonid ja võrdlusjoon, mis aitavad olulisi muutusi paremini mõista.
 
+**Leiud:**
+
+- Analüüs kuude lõikes näitab, et müük on hooajaline ning kõige tugevamad tulemused saavutatakse suvekuudel, eriti augustis. Suvel on käive keskmiselt 50% suurem kui talvel.
+- TOP 5 toodete käibed on omavahel suhteliselt lähedased. See näitab, et müügitulu ei sõltu ainult ühest kõige edukamast tootest, vaid mitmest tugevast tootest. TOP 5 toodete käive moodustab kogukäibest umbes 7% ja tegemist on kallimate toodetega. 
+
+
 **Äriline soovitus:**
 
-Pärnu kaupluse puhul on oluline arvestada hooajalise nõudlusega. Soovitan analüüsida võimalusi talveperioodi müügi suurendamiseks, näiteks hooajaliste kampaaniate, eripakkumiste ja erinevate turundustegevuste abil. Suveperioodi müügitulemusi tuleks kasutada planeerimise alusena, et optimeerida toodete valikut ja laoseisu.
+Pärnu kaupluse puhul on oluline arvestada hooajalise nõudlusega. Soovitan leida võimalusi talveperioodi müügi suurendamiseks, näiteks hooajaliste kampaaniate, eripakkumiste ja erinevate turundustegevuste abil. Suveperioodi müügitulemusi tuleks kasutada planeerimise alusena, et optimeerida toodete valikut ja laoseisu. TOP 5 toodete müüki tuleks jätkuvalt toetada.
 
 ## Andmelugu (Data Storytelling)
 
