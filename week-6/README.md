@@ -1,26 +1,19 @@
-# Week 6 — Visualiseerimise andmed
+# Week 6 — Visualiseerimine
 
 ## Minu roll
 
 **Roll C - Pärnu kaupluse dashboard + narratiiv**
 
-Minu selle nädala eesmärk oli analüüsida UrbanStyle'i Pärnu kaupluse müügiandmeid ning luua nende põhjal interaktiivne dashboard koos andmelooga.
+## Mida ma tegin
 
-Pärnu kauplus on ettevõtte väikseim füüsiline kauplus, mille müüki mõjutab tugevalt hooajalisus. Minu ülesanne oli analüüsida müügitrende, tuvastada hooajalisi mustreid, hinnata suve- ja talveperioodi erinevusi ning leida võimalusi müügi kasvatamiseks madalhooajal.
+Minu Week 6 nädala eesmärk oli analüüsida UrbanStyle'i Pärnu kaupluse müügiandmeid ning luua nende põhjal interaktiivne dashboard koos andmelooga. 
 
-Analüüsi eesmärk oli muuta andmed arusaadavaks ning esitada nende põhjal praktilisi ärilisi soovitusi.
+- analüüsisid müügitrende
+- tuvastasin hooajalisi mustreid
+- hindasin suve- ja talveperioodi erinevusi
+- leidsin võimalusi müügi kasvatamiseks madalhooajal
+- kirjutasin andmeloo, mis kirjeldab Pärnu kaupluse olukorda, peamisi andmeleidusid ja soovitusi
 
-## Minu ülesanded
-
-- **Andmete filtreerimine:** Eraldada andmestikust ainult Pärnu kaupluse andmed (`store_location = 'Pärnu'`).
-- **Müügitulemuste analüüsimine:** Analüüsida Pärnu kaupluse müügitrendi kuude lõikes ja tuvastada hooajalised muutused.
-- **Toodete analüüs:** Selgitada välja Pärnu kaupluse TOP 5 toodet ning hinnata suvekollektsiooni mõju müügitulemustele.
-- **Hooajalisuse võrdlemine:** Võrrelda suve- ja talveperioodi müügitulemusi ning hinnata nende osakaalu aastakäibest.
-- **KPI-de visualiseerimine:** Esitada peamised mõõdikud, sealhulgas kogukäive, tellimuste arv ja keskmine tellimus.
-- **Annotatsioonide lisamine:** Lisada vähemalt kaks annotatsiooni, mis toovad esile hooajalise müügitipu ja madalseisu.
-- **Viitejoone lisamine:** Lisada diagrammile aasta keskmist kuukäivet või hooajaeesmärki tähistav võrdlusjoon.
-- **Juhtide kokkuvõtte koostamine:** Sõnastada 3–5 peamist järeldust, mis selgitavad Pärnu kaupluse müügitulemusi ja arenguvõimalusi.
-- **Andmeloo kirjutamine:** Koostada 3–4 lausest koosnev narratiiv, mis kirjeldab Pärnu kaupluse olukorda, peamisi andmeleiusid ja soovitusi.
 
 ## Dashboard'i sisu
 
