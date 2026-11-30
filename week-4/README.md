@@ -38,7 +38,7 @@ Minu vastutus Week 4 jooksul on koosta müügistatistika raport: kuu- ja kategoo
 
 ## AI kasutamine:
 
-Kasutasin Gemini ja ChatGPT abi peamiselt SQL päringute debugimiseks ehk vigade leidmiseks. Ärilised järeldused ja tulemuste raport (analüüs) on minu loodud. 
+Kasutasin ChatGPT abi peamiselt SQL päringute debugimiseks ehk vigade leidmiseks. Ärilised järeldused ja tulemuste raport (analüüs) on minu loodud. 
 
 
 
