@@ -36,7 +36,9 @@ Minu vastutus Week 4 jooksul on koosta müügistatistika raport: kuu- ja kategoo
 
 [W4-session3-demo](https://docs.google.com/presentation/d/1Nc3CT6BlMXiPIJu1KvxRVRQWzAEdJ32FoD-Oh7y5uyo/edit?usp=sharing)
 
+## AI kasutamine:
 
+Kasutasin Gemini ja ChatGPT abi peamiselt SQL päringute debugimiseks ehk vigade leidmiseks. Ärilised järeldused ja tulemuste raport (analüüs) on minu loodud. 
 
 
 
