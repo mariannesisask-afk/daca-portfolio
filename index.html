@@ -1,0 +1,279 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Data Analytics Portfolio</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f8f9fb;
+  color: #172033;
+  line-height: 1.7;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 25px 9%;
+  background: white;
+  align-items: center;
+}
+
+.logo {
+  font-size: 21px;
+  font-weight: bold;
+  color: #173b65;
+}
+
+nav a {
+  text-decoration: none;
+  color: #46546a;
+  margin-left: 25px;
+  font-size: 14px;
+}
+
+.hero {
+  padding: 110px 10%;
+  background: #eaf0f7;
+}
+
+.hero small {
+  color: #4975a4;
+  letter-spacing: 3px;
+  font-weight: bold;
+}
+
+.hero h1 {
+  font-size: clamp(40px, 6vw, 68px);
+  line-height: 1.15;
+  max-width: 750px;
+  margin: 25px 0;
+}
+
+.hero p {
+  max-width: 600px;
+  color: #59677a;
+  font-size: 18px;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 14px 28px;
+  background: #173b65;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+section {
+  padding: 80px 10%;
+}
+
+.section-label {
+  color: #6684a5;
+  letter-spacing: 2px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+h2 {
+  font-size: 34px;
+  margin: 10px 0 25px;
+}
+
+.about {
+  max-width: 750px;
+  color: #59677a;
+}
+
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.skills span {
+  background: #eaf0f7;
+  padding: 10px 20px;
+  border-radius: 4px;
+  color: #173b65;
+}
+
+.projects {
+  background: white;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 22px;
+  margin-top: 35px;
+}
+
+.project-card {
+  padding: 30px;
+  border: 1px solid #e4e9ef;
+  border-radius: 8px;
+  background: #fff;
+  transition: 0.2s;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px #17203312;
+}
+
+.project-card small {
+  color: #6684a5;
+  font-weight: bold;
+}
+
+.project-card h3 {
+  margin: 15px 0;
+}
+
+.project-card p {
+  color: #667085;
+  font-size: 14px;
+}
+
+.project-card a {
+  display: inline-block;
+  margin-top: 20px;
+  color: #245b91;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.contact {
+  background: #eaf0f7;
+  text-align: center;
+}
+
+footer {
+  padding: 25px;
+  text-align: center;
+  background: #172b43;
+  color: white;
+  font-size: 13px;
+}
+
+@media(max-width: 600px) {
+  nav {
+    padding: 20px 5%;
+  }
+  nav a {
+    margin-left: 8px;
+    font-size: 12px;
+  }
+  .hero {
+    padding: 75px 7%;
+  }
+  section {
+    padding: 60px 7%;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <div class="logo">PORTFOLIO.</div>
+  <div>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <small>DATA ANALYST PORTFOLIO</small>
+  <h1>Turning Data Into Meaningful Insights.</h1>
+  <p>
+    Welcome to my portfolio. I am developing my skills
+    in data analytics through practical projects,
+    data exploration and problem solving.
+  </p>
+  <a class="btn" href="#projects">Explore My Work →</a>
+</header>
+
+<section id="about">
+  <div class="section-label">01 / ABOUT ME</div>
+  <h2>About Me</h2>
+  <p class="about">
+    I am a participant in the Data Analyst Career
+    Accelerator (DACA) programme, building practical
+    experience in data analytics, SQL, Python and
+    data-driven problem solving.
+    This portfolio documents my learning journey
+    and projects.
+  </p>
+
+  <div class="skills">
+    <span>SQL</span>
+    <span>Python</span>
+    <span>Excel</span>
+    <span>Data Cleaning</span>
+    <span>Data Analysis</span>
+    <span>GitHub</span>
+  </div>
+</section>
+
+<section class="projects" id="projects">
+  <div class="section-label">02 / MY WORK</div>
+  <h2>Selected Projects</h2>
+  <p>My learning journey and practical work in data analytics.</p>
+
+  <div class="project-grid">
+
+    <div class="project-card">
+      <small>WEEK 00</small>
+      <h3>Getting Started</h3>
+      <p>GitHub, Supabase and Python environment setup.</p>
+      <a href="week-0/README.md">View Project →</a>
+    </div>
+
+    <div class="project-card">
+      <small>WEEK 01</small>
+      <h3>SQL Fundamentals</h3>
+      <p>SQL queries and practical database exploration.</p>
+      <a href="week-1/README.md">View Project →</a>
+    </div>
+
+    <div class="project-card">
+      <small>WEEK 02</small>
+      <h3>Data Cleaning</h3>
+      <p>Data quality, cleaning techniques and error prevention.</p>
+      <a href="week-2/README.md">View Project →</a>
+    </div>
+
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="section-label">03 / GET IN TOUCH</div>
+  <h2>Let's Connect</h2>
+  <p>Interested in data analytics and new opportunities.</p>
+  <a class="btn" href="mailto:YOUR_EMAIL@example.com">
+    Contact Me
+  </a>
+</section>
+
+<footer>
+  © 2026 Data Analytics Portfolio
+</footer>
+
+</body>
+</html>
