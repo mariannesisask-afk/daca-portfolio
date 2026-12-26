@@ -40,7 +40,6 @@ See repositoorium sisaldab minu DACA õppeprojekte ja portfooliot.
 ### Week 9: Karjääri ettevalmistus
 - Värbamisjuhend tööandja pilgu läbi ✅
 
-### Week 10:
 
 ## Oskused
 
