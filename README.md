@@ -2,7 +2,7 @@
 
 **Programm:** Data Analyst Career Accelerator (DACA)  
 **Osaleja:** Marianne Sisask  
-**Algus:** 23.09.2026
+**Algus:** 09.2026
 
 ## Kirjeldus
 
